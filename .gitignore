@@ -1,0 +1,22 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# local secrets / environment files
+.env
+.env.*
+!.env.example
+
+# generated datasets and model outputs
+*.csv
+*.parquet
+*.pkl
+*.joblib
+
+# local logs
+*.log
